@@ -1,1 +1,1 @@
-Welcome to the web-components wiki!
+Welcome to the web-components wiki
